@@ -1,0 +1,6 @@
+# Files to not include in git
+part_5_final_implementation/target
+part_5_final_implementation/scratch_pad
+
+*.class
+part_5_final_implementation/.metadata/
